@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.lajungla.caballeriza",
+        "sha256_cert_fingerprints": ["B0:41:CF:57:FA:6F:7C:DE:86:C7:EC:23:AA:68:31:6B:19:CB:8C:C6:33:8B:0C:D6:B9:D7:45:F2:0C:A8:F7:C5"]
+      }
+    }]
